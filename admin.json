@@ -1,0 +1,6 @@
+{
+  "admin_id": "pradeep.varma",
+  "display_name": "Pradeep Varma",
+  "password_hash": "scrypt:32768:8:1$shCHESiKrvQen9jJ$bd984ba2e80a6cc87546c612c5caa0a189bbd22f099645382386bf3c3cc4dd98bb412feb5d1716cc967ce4daadc6c045f28f2b1f1bdb3a7406dd51a68a4c39ee",
+  "session_secret": "ebc240f4e43302b6868a783e6895e77cd411e148d7ad25bd0af04fd9aef3e6c094339b904df6829cfe6b3fcf6ea42d01"
+}

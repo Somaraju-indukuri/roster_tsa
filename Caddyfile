@@ -1,0 +1,4 @@
+{$DOMAIN} {
+    reverse_proxy dashboard:8080
+    encode gzip
+}
